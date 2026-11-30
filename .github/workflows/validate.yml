@@ -1,0 +1,21 @@
+name: validate
+
+# Ported from .circleci/config.yml (KEV-487). Like the CircleCI workflow, this runs on every branch except main.
+on:
+  push:
+    branches-ignore:
+      - main
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    # We have to use version 3.12.1 because 3.12.2 has a regression where dead links don't return a failing exit code
+    # See: https://github.com/tcort/markdown-link-check/issues/457 and https://github.com/tcort/markdown-link-check/pull/452
+    container: ghcr.io/tcort/markdown-link-check:3.12.1
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check links in Markdown docs
+        run: |
+          markdown-link-check --config markdown-link-check-config.json --retry -v $(find . -iname '*.md' | grep -v 'TEMPLATE/')
