@@ -18,6 +18,7 @@
         {"pattern":"^https://.*forbes.com/", "//": "Returns 403s, presumably because they don't want bots crawling their site"},
         {"pattern":"^https://([a-z0-9-]+\\.)?substack\\.com", "//": "Returns 403s to GitHub Actions runners, presumably to block bots (as of 2026-11-30)"},
         {"pattern":"^https://www\\.gutenberg\\.org", "//": "Returns 503s to GitHub Actions runners (as of 2026-11-30)"},
+        {"pattern":"^https://www\\.instagram\\.com", "//": "Returns 429s even with retries, presumably to block bots (as of 2026-11-30)"},
         {"pattern":"^https://www\\.linkedin\\.com", "//": "Returns 429s even with retries, presumably to block bots (as of 2026-11-30)"},
         {"pattern":"^https://www\\.verywellhealth\\.com", "//": "Returns 402s and 403s, presumably to block bots (as of 2026-11-30)"},
         {"pattern":"^https://www\\.nih\\.gov", "//": "Returns 403s, presumably to block bots (as of 2026-11-30)"},
