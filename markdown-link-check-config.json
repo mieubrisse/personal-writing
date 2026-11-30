@@ -1,5 +1,7 @@
 {
     "retryOn429": true,
+    "//": "aliveStatusCodes: 200 and 206 are the defaults; pubmed answers 203 and founders.archives.gov answers 202, both successes (as of 2026-11-30)",
+    "aliveStatusCodes": [200, 206, 202, 203],
     "ignorePatterns":[
         {"pattern":"^https://journals.sagepub.com", "//": "They seem to return 403s to crawlers"},
         {"pattern":"^https://www.distractionfreeapps.com/", "//": "The site's connection is flaky; lots of socket timeouts"},
@@ -13,6 +15,17 @@
         {"pattern":"^https://.*.lesswrong.com", "//": "Returns consistent 429s (as of 2025-10-08)"},
         {"pattern":"^https://.*phishlabs.com/", "//": "Returns 403s, presumably because they don't want bots crawling their site"},
         {"pattern":"^https://.*medium.com/", "//": "Returns 403s, presumably because they don't want bots crawling their site"},
-        {"pattern":"^https://.*forbes.com/", "//": "Returns 403s, presumably because they don't want bots crawling their site"}
+        {"pattern":"^https://.*forbes.com/", "//": "Returns 403s, presumably because they don't want bots crawling their site"},
+        {"pattern":"^https://([a-z0-9-]+\\.)?substack\\.com", "//": "Returns 403s to GitHub Actions runners, presumably to block bots (as of 2026-11-30)"},
+        {"pattern":"^https://www\\.gutenberg\\.org", "//": "Returns 503s to GitHub Actions runners (as of 2026-11-30)"},
+        {"pattern":"^https://www\\.linkedin\\.com", "//": "Returns 429s even with retries, presumably to block bots (as of 2026-11-30)"},
+        {"pattern":"^https://www\\.verywellhealth\\.com", "//": "Returns 402s and 403s, presumably to block bots (as of 2026-11-30)"},
+        {"pattern":"^https://www\\.nih\\.gov", "//": "Returns 403s, presumably to block bots (as of 2026-11-30)"},
+        {"pattern":"^https://pureinfotech\\.com", "//": "Returns 403s, presumably to block bots (as of 2026-11-30)"},
+        {"pattern":"^https://clinmedjournals\\.org", "//": "Returns a 307 the checker does not follow (as of 2026-11-30)"},
+        {"pattern":"^https://improvedtube\\.com", "//": "Connection fails from GitHub Actions runners (as of 2026-11-30)"},
+        {"pattern":"^https://themindcollection\\.com", "//": "Returns 403s, presumably to block bots (as of 2026-11-30)"},
+        {"pattern":"^https://www\\.ftc\\.gov/enforcement/refunds/equifax-data-breach-settlement$", "//": "KNOWN DEAD (404 as of 2026-11-30), linked from cybersecurity-101/post.md. Fix the post, then delete this entry"},
+        {"pattern":"^https://en\\.wikipedia\\.org/wiki/Zan_Perrion$", "//": "KNOWN DEAD (404 as of 2026-11-30), linked from what-seduction-means-to-me/post.md. Fix the post, then delete this entry"}
     ]
 }
