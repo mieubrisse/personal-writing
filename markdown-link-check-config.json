@@ -26,7 +26,6 @@
         {"pattern":"^https://clinmedjournals\\.org", "//": "Returns a 307 the checker does not follow (as of 2026-11-30)"},
         {"pattern":"^https://improvedtube\\.com", "//": "Connection fails from GitHub Actions runners (as of 2026-11-30)"},
         {"pattern":"^https://themindcollection\\.com", "//": "Returns 403s, presumably to block bots (as of 2026-11-30)"},
-        {"pattern":"^https://www\\.ftc\\.gov/enforcement/refunds/equifax-data-breach-settlement$", "//": "KNOWN DEAD (404 as of 2026-11-30), linked from cybersecurity-101/post.md. Fix the post, then delete this entry"},
-        {"pattern":"^https://en\\.wikipedia\\.org/wiki/Zan_Perrion$", "//": "KNOWN DEAD (404 as of 2026-11-30), linked from what-seduction-means-to-me/post.md. Fix the post, then delete this entry"}
+        {"pattern":"^https://www\\.ftc\\.gov", "//": "Returns 404s to datacenter IPs, homepage included, while serving 200 to other clients, presumably to block bots (as of 2026-12-01)"}
     ]
 }
