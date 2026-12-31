@@ -36,7 +36,7 @@ If you're like most people, you have 2-3 passwords that you use across your emai
 
 The good news: all these problems go away with a simple tool called a password manager. 
 
-A password manager's function is twofold: first, it will store all your username/password logins for you in a database that is encrypted with a "master password" so that [not even the password manager company gets to see them](https://blog.1password.com/what-if-1password-gets-hacked/). This frees you from needing to remember anything but the master password, and gives you a record of exactly what credentials you used for that site you haven't touched in 3 years. 
+A password manager's function is twofold: first, it will store all your username/password logins for you in a database that is encrypted with a "master password" so that [not even the password manager company gets to see them](https://support.1password.com/1password-security/). This frees you from needing to remember anything but the master password, and gives you a record of exactly what credentials you used for that site you haven't touched in 3 years. 
 
 Second, when signing up for new sites, a password manager will provide a secure password generator that allows you to create long passwords of random text like `^19@VjCwvYrs1@W88bT9HBJWn@2aK4` (which are exceedingly hard to break). All your passwords are stored in the database, so you get a damn robust password without any additional load on your memory. Better yet, each site will have a unique random password so Marriott's ineptitude won't compromise your other accounts (e.g. your bank!).
 
